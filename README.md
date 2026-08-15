@@ -24,29 +24,14 @@ host-testable crates holding the math, so the hard parts can be tested without a
 | **[meteo](https://github.com/enomado/meteo)** | Atmospheric pressure logger on ESP32-C3 / `esp-hal` — BMP390, Wi-Fi upload, NTP time sync. |
 | **[smitters](https://github.com/enomado/smitters)** | Smith chart math and rendering. UI-agnostic core, with an egui integration for interactive charts. |
 
-### Geometry & numerics
+### Desktop, UI & tooling
 
 | | |
 |---|---|
 | **[merka](https://github.com/enomado/merka)** | 2D parametric sketch editor — Rust + Bevy + egui, with a Gauss–Newton geometric constraint solver. |
-| **[pygear3](https://github.com/enomado/pygear3)** | Python 3 fork of `pygear`: involute gear geometry and gear hobbing simulation (pythonocc-core 7.x, typed). |
-| **[guillotine-cutting-2d](https://github.com/enomado/guillotine-cutting-2d)** | Evolutionary algorithm for the 2D guillotine cutting problem (sheet nesting). |
-
-### Desktop UI (egui)
-
-| | |
-|---|---|
 | **[egui_dockyard](https://github.com/enomado/egui_dockyard)** | A deliberately vibe-coded docking and workspace layout system for egui. |
 | **[fretboard](https://github.com/enomado/fretboard)** | Interactive fretboard visualizer — scales, tunings (cello / guitar / minor thirds), logarithmic fret spacing, hot reload. |
-| **[eframe_three_d_sample](https://github.com/enomado/eframe_three_d_sample)** | Minimal `eframe` + `three-d` integration sample. |
-
-### Measurements, benchmarks & fixes
-
-| | |
-|---|---|
 | **[ron-bench](https://github.com/enomado/ron-bench)** | Throughput / conformance / scaling harnesses for the `ron` parser — RON vs `serde_json`, PEG conformance, an O(N) vs O(N²) oracle. |
-| **[android-permission-lifecycle-probe](https://github.com/enomado/android-permission-lifecycle-probe)** | What `MainEvent`s actually fire around the Android runtime-permission dialog under `NativeActivity` (for [android-activity#174](https://github.com/rust-mobile/android-activity/issues/174)). |
-| **[tdesktop-streaming-abort-fix](https://github.com/enomado/tdesktop-streaming-abort-fix)** | Patched Arch `telegram-desktop` build fixing the SIGABRT on media-streaming teardown ([tdesktop#30840](https://github.com/telegramdesktop/tdesktop/issues/30840)). |
 
 ---
 

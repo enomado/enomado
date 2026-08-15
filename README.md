@@ -6,6 +6,9 @@ firmware, measurement rigs, geometry and numerics, and the desktop UIs that driv
 Most of what's here follows the same pattern — a `no_std` firmware crate for the MCU, plus
 host-testable crates holding the math, so the hard parts can be tested without a scope on the bench.
 
+In a past life I was a web developer — backend and frontend. It's all unrelated experience;
+it just explains the older repos here.
+
 ---
 
 ### Motion control & firmware
